@@ -1,0 +1,1423 @@
+[
+  {
+    "name": "Корона Тузов",
+    "description": "Три туза под золотой короной — символ абсолютного превосходства за столом Seka-Room. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/01.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "01_01",
+    "edition": 5
+  },
+  {
+    "name": "Джокер — шестёрка пик",
+    "description": "Шестёрка пик — легендарный джокер Секи, способный перевернуть исход самой напряжённой раздачи. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/02.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "02_02",
+    "edition": 5
+  },
+  {
+    "name": "Кубок чемпиона TON",
+    "description": "Турнирный кубок с кристаллом TON для чемпионов главных событий Seka-Room. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/03.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "03_03",
+    "edition": 10
+  },
+  {
+    "name": "Ва-банк",
+    "description": "Решающий ход ва-банк: стопки фишек и звезда Telegram Stars на кону. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/04.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "04_04",
+    "edition": 15
+  },
+  {
+    "name": "В тёмную",
+    "description": "Смелая игра в тёмную — ставка без взгляда в карты для самых хладнокровных игроков. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/05.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "05_05",
+    "edition": 15
+  },
+  {
+    "name": "Свара",
+    "description": "Свара — переигровка равного банка, когда за столом решается судьба всей партии. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/06.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "06_06",
+    "edition": 10
+  },
+  {
+    "name": "Сундук TON",
+    "description": "Сокровищница Seka-Room с символикой TON — награда для лучших коллекционеров. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/07.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "07_07",
+    "edition": 10
+  },
+  {
+    "name": "Королевская корона",
+    "description": "Королевская корона за столом — знак признанного лидера Секи. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/08.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "08_08",
+    "edition": 10
+  },
+  {
+    "name": "Джекпот TON × Stars",
+    "description": "Двойной джекпот в стилистике TON × Telegram Stars — редчайший трофей серии. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/09.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "09_09",
+    "edition": 5
+  },
+  {
+    "name": "Легенда Секи",
+    "description": "Единственный экземпляр 1/1 — высший титул «Легенда Секи» в коллекции Seka-Room. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/legends/10.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Легенды стола"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Mythic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "1"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/1"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Легенда стола"
+      }
+    ],
+    "group": "legends",
+    "key": "10_10",
+    "edition": 1
+  },
+  {
+    "name": "Королевская фишка 1",
+    "description": "Стартовая фишка номиналом 1 из серии Seka-Room. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/01_chip_1.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "1"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "01_01_chip_1",
+    "edition": 25
+  },
+  {
+    "name": "Королевская фишка 5",
+    "description": "Коллекционная фишка номиналом 5 в фирменной палитре Seka-Room. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/02_chip_5.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "02_02_chip_5",
+    "edition": 25
+  },
+  {
+    "name": "Королевская фишка 10",
+    "description": "Коллекционная фишка номиналом 10 для первых уверенных ставок. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/03_chip_10.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "03_03_chip_10",
+    "edition": 25
+  },
+  {
+    "name": "Королевская фишка 50",
+    "description": "Коллекционная фишка номиналом 50 — символ уверенной игры. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/04_chip_50.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "50"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "04_04_chip_50",
+    "edition": 15
+  },
+  {
+    "name": "Королевская фишка 100",
+    "description": "Коллекционная фишка номиналом 100 — классика больших раздач. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/05_chip_100.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "100"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "05_05_chip_100",
+    "edition": 15
+  },
+  {
+    "name": "Королевская фишка 500",
+    "description": "Коллекционная фишка номиналом 500 для серьёзных банков. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/06_chip_500.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "500"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "06_06_chip_500",
+    "edition": 10
+  },
+  {
+    "name": "Королевская фишка 1000",
+    "description": "Коллекционная фишка номиналом 1 000 — выбор опытных игроков. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/07_chip_1000.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "1000"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "07_07_chip_1000",
+    "edition": 10
+  },
+  {
+    "name": "Королевская фишка 5000",
+    "description": "Премиальная фишка номиналом 5 000 для высоких столов. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/08_chip_5000.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "5000"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "08_08_chip_5000",
+    "edition": 5
+  },
+  {
+    "name": "Королевская фишка 10000",
+    "description": "Высший номинал фишки 10 000 в коллекции Seka-Room. Номинал — художественный элемент. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/09_chip_10000.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Номинал",
+        "value": "10000"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Фишка"
+      }
+    ],
+    "group": "chips",
+    "key": "09_09_chip_10000",
+    "edition": 5
+  },
+  {
+    "name": "Королевский стек",
+    "description": "Единственный экземпляр 1/1 — Королевский стек Seka-Room, главный трофей серии фишек. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/chips/10_royal_stack.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Королевские фишки"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Mythic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "1"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/1"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Стек фишек"
+      }
+    ],
+    "group": "chips",
+    "key": "10_10_royal_stack",
+    "edition": 1
+  },
+  {
+    "name": "Сека тузов",
+    "description": "Единственный экземпляр 1/1 — чистая Сека тузов, сильнейшая комбинация в игре Сека. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/01_seka_aces.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Mythic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "1"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/1"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ace of spades, Ace of hearts, Ace of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "Сека тузов"
+      }
+    ],
+    "group": "master",
+    "key": "01_01_seka_aces",
+    "edition": 1
+  },
+  {
+    "name": "Сека королей",
+    "description": "Чистая Сека королей — три короля разных мастей, элитная комбинация стола. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/02_seka_kings.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "King of spades, King of hearts, King of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "Сека королей"
+      }
+    ],
+    "group": "master",
+    "key": "02_02_seka_kings",
+    "edition": 5
+  },
+  {
+    "name": "Сека дам",
+    "description": "Чистая Сека дам — изящная и грозная комбинация из трёх дам. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/03_seka_queens.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Queen of spades, Queen of hearts, Queen of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "Сека дам"
+      }
+    ],
+    "group": "master",
+    "key": "03_03_seka_queens",
+    "edition": 5
+  },
+  {
+    "name": "Сека валетов",
+    "description": "Чистая Сека валетов — редкий тройной расклад, приносящий победу в банке. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/04_seka_jacks.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Jack of spades, Jack of hearts, Jack of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "Сека валетов"
+      }
+    ],
+    "group": "master",
+    "key": "04_04_seka_jacks",
+    "edition": 10
+  },
+  {
+    "name": "Сека десяток",
+    "description": "Чистая Сека десяток — младшая, но непобедимая для очковых рук тройка. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/05_seka_tens.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ten of spades, Ten of hearts, Ten of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "Сека десяток"
+      }
+    ],
+    "group": "master",
+    "key": "05_05_seka_tens",
+    "edition": 10
+  },
+  {
+    "name": "32 очка",
+    "description": "32 очка с джокером-шестёркой пик — максимум среди очковых комбинаций Секи. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/06_points_32.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ace of hearts, King of hearts, Six of spades"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "32 очка"
+      }
+    ],
+    "group": "master",
+    "key": "06_06_points_32",
+    "edition": 10
+  },
+  {
+    "name": "31 очко",
+    "description": "31 очко в одну масть (туз, король, дама пик) — классическая сильная рука. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/07_points_31.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ace of spades, King of spades, Queen of spades"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "31 очко"
+      }
+    ],
+    "group": "master",
+    "key": "07_07_points_31",
+    "edition": 15
+  },
+  {
+    "name": "30 очков",
+    "description": "30 очков в бубнах (король, дама, валет) — солидная одномастная комбинация. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/08_points_30.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "King of diamonds, Queen of diamonds, Jack of diamonds"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "30 очков"
+      }
+    ],
+    "group": "master",
+    "key": "08_08_points_30",
+    "edition": 15
+  },
+  {
+    "name": "22 очка",
+    "description": "22 очка на паре тузов — крепкая рука, уверенно держащая темп раздачи. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/09_points_22.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ace of hearts, Ace of spades, King of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "22 очка"
+      }
+    ],
+    "group": "master",
+    "key": "09_09_points_22",
+    "edition": 15
+  },
+  {
+    "name": "21 очко",
+    "description": "21 очко в трефах — сбалансированная рабочая комбинация. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/10_points_21.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ace of clubs, King of clubs, Queen of diamonds"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "21 очко"
+      }
+    ],
+    "group": "master",
+    "key": "10_10_points_21",
+    "edition": 25
+  },
+  {
+    "name": "20 очков",
+    "description": "20 очков в червах — уверенная стартовая рука для активного торга. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/11_points_20.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "King of hearts, Queen of hearts, Jack of spades"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "20 очков"
+      }
+    ],
+    "group": "master",
+    "key": "11_11_points_20",
+    "edition": 25
+  },
+  {
+    "name": "11 очков",
+    "description": "11 очков на тузе — рука, с которой начинается искусство блефа. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/12_points_11.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "Ace of diamonds, King of clubs, Queen of hearts"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "11 очков"
+      }
+    ],
+    "group": "master",
+    "key": "12_12_points_11",
+    "edition": 25
+  },
+  {
+    "name": "10 очков",
+    "description": "10 очков — минимальная комбинация, победа с которой ценится особенно высоко. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/master/13_points_10.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Мастер комбинаций"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Uncommon"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "25"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/25..25/25"
+      },
+      {
+        "trait_type": "Карты",
+        "value": "King of spades, Queen of diamonds, Jack of clubs"
+      },
+      {
+        "trait_type": "Комбинация",
+        "value": "10 очков"
+      }
+    ],
+    "group": "master",
+    "key": "13_13_points_10",
+    "edition": 25
+  },
+  {
+    "name": "Кубок тузов",
+    "description": "Турнирный кубок тузов — награда за победу в элитном турнире Seka-Room. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/01.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "01_01",
+    "edition": 5
+  },
+  {
+    "name": "Кубок королей",
+    "description": "Турнирный кубок королей — трофей для лидеров рейтинговых серий. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/02.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "02_02",
+    "edition": 10
+  },
+  {
+    "name": "Кубок дам",
+    "description": "Турнирный кубок дам — изысканный приз для призёров игровых событий. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/03.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "03_03",
+    "edition": 10
+  },
+  {
+    "name": "Кубок валетов",
+    "description": "Турнирный кубок валетов — знак мастерства в регулярных турнирах. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/04.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "04_04",
+    "edition": 15
+  },
+  {
+    "name": "Кубок десяток",
+    "description": "Турнирный кубок десяток — памятный трофей активного участника. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/05.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "05_05",
+    "edition": 15
+  },
+  {
+    "name": "Кубок крупного банка",
+    "description": "Кубок крупного банка — награда за самый впечатляющий занос турнира. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/06.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Epic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "10"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/10..10/10"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "06_06",
+    "edition": 10
+  },
+  {
+    "name": "Кубок мастера блефа",
+    "description": "Кубок мастера блефа — приз для тех, кто выигрывает характером, а не только картой. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/07.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Rare"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "15"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/15..15/15"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "07_07",
+    "edition": 15
+  },
+  {
+    "name": "Кубок TON",
+    "description": "Кубок TON — специальный трофей партнерских и сезонных турниров. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/08.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "08_08",
+    "edition": 5
+  },
+  {
+    "name": "Кубок Stars",
+    "description": "Кубок Telegram Stars — звёздная награда для лучших игроков сезона. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/09.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Legendary"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "5"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/5..5/5"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "09_09",
+    "edition": 5
+  },
+  {
+    "name": "Кубок легенд",
+    "description": "Единственный экземпляр 1/1 — главный «Кубок легенд» за всю историю Seka-Room. Цифровой коллекционный предмет Seka-Room (https://t.me/SekaRostovBot/app). Не даёт права на начисление фишек, Telegram Stars или TON.",
+    "image": "https://raw.githubusercontent.com/SenyaShaliy/Seka-Room_NFT/main/images/cups/10.png",
+    "external_url": "https://t.me/SekaRostovBot/app",
+    "attributes": [
+      {
+        "trait_type": "Коллекция",
+        "value": "Seka-Room — Кубок легенд"
+      },
+      {
+        "trait_type": "Редкость",
+        "value": "Mythic"
+      },
+      {
+        "trait_type": "Тираж",
+        "value": "1"
+      },
+      {
+        "trait_type": "Номер",
+        "value": "1/1"
+      },
+      {
+        "trait_type": "Тип",
+        "value": "Турнирный кубок"
+      }
+    ],
+    "group": "cups",
+    "key": "10_10",
+    "edition": 1
+  }
+]
